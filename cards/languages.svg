@@ -3,22 +3,22 @@
 <text x="20" y="30" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#00FF41">Top Languages</text>
 <clipPath id="bar"><rect x="20" y="42" width="260" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="20.00" y="42" width="89.80" height="8" fill="#dea584"/>
-<rect x="109.80" y="42" width="88.29" height="8" fill="#3572A5"/>
-<rect x="198.08" y="42" width="28.53" height="8" fill="#89e051"/>
-<rect x="226.61" y="42" width="19.10" height="8" fill="#e34c26"/>
-<rect x="245.71" y="42" width="10.03" height="8" fill="#44a51c"/>
-<rect x="255.74" y="42" width="8.92" height="8" fill="#f1e05a"/>
+<rect x="20.00" y="42" width="89.11" height="8" fill="#dea584"/>
+<rect x="109.11" y="42" width="88.97" height="8" fill="#3572A5"/>
+<rect x="198.08" y="42" width="28.94" height="8" fill="#89e051"/>
+<rect x="227.02" y="42" width="18.95" height="8" fill="#e34c26"/>
+<rect x="245.97" y="42" width="9.95" height="8" fill="#44a51c"/>
+<rect x="255.92" y="42" width="8.86" height="8" fill="#f1e05a"/>
 </g>
 <circle cx="25" cy="70" r="5" fill="#dea584"/>
-<text x="36" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">Rust 34.5%</text>
+<text x="36" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">Rust 34.3%</text>
 <circle cx="165" cy="70" r="5" fill="#3572A5"/>
-<text x="176" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">Python 34.0%</text>
+<text x="176" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">Python 34.2%</text>
 <circle cx="25" cy="92" r="5" fill="#89e051"/>
-<text x="36" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">Shell 11.0%</text>
+<text x="36" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">Shell 11.1%</text>
 <circle cx="165" cy="92" r="5" fill="#e34c26"/>
 <text x="176" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">HTML 7.3%</text>
 <circle cx="25" cy="114" r="5" fill="#44a51c"/>
-<text x="36" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">QML 3.9%</text>
+<text x="36" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">QML 3.8%</text>
 <circle cx="165" cy="114" r="5" fill="#f1e05a"/>
 <text x="176" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">JavaScript 3.4%</text></svg>
